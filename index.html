@@ -119,7 +119,8 @@
   }
   .nota strong{color:var(--verde)}
 
-  .tabla{width:100%;border-collapse:collapse;margin:0 0 18px;font-size:14px;display:block;overflow-x:auto}
+  .tabla-scroll{overflow-x:auto;margin:0 0 18px;-webkit-overflow-scrolling:touch}
+  .tabla{width:100%;border-collapse:collapse;font-size:14px;min-width:520px}
   .tabla th,.tabla td{border:1px solid var(--borde);padding:10px 12px;text-align:left;vertical-align:top}
   .tabla th{background:#f8faff;font-weight:700;white-space:nowrap}
   .tabla td strong{font-weight:700}
@@ -269,6 +270,7 @@
     <section id="datos">
       <h2><span class="num">3</span> Datos personales que tratamos</h2>
       <p>Solo tratamos los datos necesarios para operar la aplicación:</p>
+      <div class="tabla-scroll">
       <table class="tabla">
         <thead>
           <tr><th>Categoría</th><th>Datos</th><th>Origen</th></tr>
@@ -301,6 +303,7 @@
           </tr>
         </tbody>
       </table>
+      </div>
       <h3>Datos que no tratamos</h3>
       <ul>
         <li>No accedemos a contactos, fotografías, archivos personales, ubicación GPS, cámara, micrófono ni mensajes del dispositivo.</li>
@@ -311,6 +314,7 @@
 
     <section id="finalidades">
       <h2><span class="num">4</span> Para qué usamos los datos y con qué base legal</h2>
+      <div class="tabla-scroll">
       <table class="tabla">
         <thead>
           <tr><th>Finalidad</th><th>Base legal</th></tr>
@@ -342,6 +346,7 @@
           </tr>
         </tbody>
       </table>
+      </div>
       <p>
         No utilizamos los datos para perfilamiento comercial, publicidad ni decisiones automatizadas
         que afecten a las personas.
